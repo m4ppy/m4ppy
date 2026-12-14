@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 | --- | --- | --- |
 | [**leetcode-notes**](https://github.com/m4ppy/leetcode-notes) | algorithms & data structures problem solving for leetcode | algorithms |
 | [**smart-glasses-vision-research**](https://github.com/m4ppy/smart-glasses-vision-research) | computer vision research for smart glasses | research |
-| [**neural-lab**](https://github.com/m4ppy/neural-lab) | interactive 3D lab for exploring machine learning algorithms | machine learning |
+| [**neural-lab**](https://github.com/m4ppy/neural-lab) | interactive 3D lab for exploring machine learning algorithms | frontend |
 | [**neural-vision**](https://github.com/m4ppy/neural-vision) | immersive 3D simulation of smart glasses and computer vision | frontend |
 | [**OMO-BE**](https://github.com/OMO-team/OMO-BE) | backend for the [OMO](https://github.com/OMO-team) team project | backend |
 | [**evention-backend**](https://github.com/m4ppy/evention-backend) | ticket management system | backend |
